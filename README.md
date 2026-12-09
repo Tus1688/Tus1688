@@ -1,4 +1,4 @@
-Currently working as an RLHF / SFT Engineer who works on SOTA LLM.
+Currently working as an SDLC Research Fellow who works on SOTA LLMs.
 
 My publications:
 
